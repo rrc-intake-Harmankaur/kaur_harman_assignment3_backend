@@ -1,1 +1,4 @@
 node_modules/
+firebase-credentials.json
+dist
+.env
